@@ -52,9 +52,9 @@ contextualizado e progresso persistido por usuário. O método é deliberadament
 **replicável**: a arquitetura separa o conteúdo (CMS) do código, de modo que a mesma
 base pode servir a outras línguas em risco.
 
-O resultado da pesquisa será submetido à **Jornada de Iniciação Científica** da
-UniCatólica, com avaliação heurística conduzida por docentes (10 Heurísticas de
-Nielsen, escala de severidade 0–4).
+A pesquisa foi apresentada em outubro de 2026 na **Jornada de Iniciação Científica**
+da UniCatólica. O aplicativo passou por avaliação heurística com três especialistas em
+usabilidade (10 Heurísticas de Nielsen, escala de severidade 0–4).
 
 ## Por que isso importa
 
